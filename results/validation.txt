@@ -1,0 +1,2 @@
+Max AC complex error: 3.377e-16
+Max transient voltage error: 0.001832 V

@@ -1,0 +1,4 @@
+Diode DC error (V): 2.41565656e-11
+NMOS small-signal gain: (-0.999999999+0j)
+Adaptive RC max error (V): 0.00162439564
+Accepted steps: 163
